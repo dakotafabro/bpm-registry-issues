@@ -1,0 +1,41 @@
+name: Policy feedback
+about: Suggest improvements to registry governance language
+labels: ["policy", "triage"]
+title: "[Policy] <short summary>"
+body:
+  - type: checkboxes
+    id: policy_area
+    attributes:
+      label: Policy area
+      options:
+        - label: Open Source Ethos
+        - label: Terms of Use
+        - label: Privacy Policy
+        - label: Contributor Agreement
+        - label: Escalation process
+    validations:
+      required: true
+
+  - type: textarea
+    id: current_language
+    attributes:
+      label: Current language reference
+      placeholder: Quote or link the current language
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed_language
+    attributes:
+      label: Proposed language
+      placeholder: Proposed wording
+    validations:
+      required: true
+
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Rationale
+      placeholder: Why this improves clarity, safety, or transparency
+    validations:
+      required: true

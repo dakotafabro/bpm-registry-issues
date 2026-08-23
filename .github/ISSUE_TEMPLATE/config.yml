@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Open Source Ethos
+    url: https://www.usebpm.dev/open-source-ethos
+    about: Review community principles and contribution standards.
+  - name: Terms of Use
+    url: https://www.usebpm.dev/terms-of-use
+    about: Review terms governing registry usage.
+  - name: Privacy Policy
+    url: https://www.usebpm.dev/privacy-policy
+    about: Review privacy and data handling practices.
+  - name: Contributor Agreement
+    url: https://www.usebpm.dev/contributor-agreement
+    about: Review contributor responsibilities.

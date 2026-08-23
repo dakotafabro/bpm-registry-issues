@@ -1,0 +1,70 @@
+name: Package report
+about: Report a package concern for review
+labels: ["package-report", "triage"]
+title: "[Package Report] <package-name>: <short summary>"
+body:
+  - type: input
+    id: package_name
+    attributes:
+      label: Package name
+      placeholder: learning-mode
+    validations:
+      required: true
+
+  - type: input
+    id: package_url
+    attributes:
+      label: Package URL
+      placeholder: https://www.usebpm.dev/packages/<name>
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: concern_type
+    attributes:
+      label: Concern type
+      options:
+        - label: Safety risk
+        - label: Transparency concern
+        - label: Terms of Use concern
+        - label: Privacy concern
+        - label: Contributor Agreement concern
+        - label: Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What appears to be wrong and why it matters
+      placeholder: Clear summary of the concern
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Include logs, links, screenshots, or relevant snippets
+      placeholder: Evidence and supporting context
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact and risk
+      description: Who is impacted and how severe is the potential harm
+      placeholder: Impact and risk details
+    validations:
+      required: true
+
+  - type: textarea
+    id: remediation
+    attributes:
+      label: Suggested remediation
+      description: Optional recommendation for remediation
+      placeholder: Suggested next steps
+    validations:
+      required: false
