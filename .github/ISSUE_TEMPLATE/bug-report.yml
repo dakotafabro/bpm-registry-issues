@@ -1,5 +1,5 @@
 name: Bug report
-about: Report a site or CLI issue
+description:  Report a site or CLI issue
 labels: ["bug", "triage"]
 title: "[Bug] <short summary>"
 body:

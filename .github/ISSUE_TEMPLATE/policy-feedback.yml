@@ -1,5 +1,5 @@
 name: Policy feedback
-about: Suggest improvements to registry governance language
+description:  Suggest improvements to registry governance language
 labels: ["policy", "triage"]
 title: "[Policy] <short summary>"
 body:

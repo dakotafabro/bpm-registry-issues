@@ -1,5 +1,5 @@
 name: Package report
-about: Report a package concern for review
+description:  Report a package concern for review
 labels: ["package-report", "triage"]
 title: "[Package Report] <package-name>: <short summary>"
 body:
