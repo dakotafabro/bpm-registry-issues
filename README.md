@@ -1,5 +1,7 @@
 # bpm-registry-issues
 
+**Release:** `v0.0.1`
+
 This repository is the public issue tracker for **usebpm.dev**.
 
 Use this space to report package concerns, file product bugs, and share policy feedback.
@@ -43,3 +45,10 @@ If a violation is confirmed:
 If a package is deemed high risk, maintainers may remove it with documented reasoning and evidence.
 
 Contributors may appeal moderation decisions by opening a policy issue.
+
+## Contributor collaboration and moderation support
+
+Contributors are encouraged to actively support moderation efforts by providing clear issue details, reproducible evidence, and respectful follow-up during investigations. Contributors are also encouraged to support fellow contributors with remedying flagged packages through constructive, safety-focused collaboration.
+
+
+Issue reporting: https://github.com/dakotafabro/bpm-registry-issues/issues
